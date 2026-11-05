@@ -1,8 +1,6 @@
 <h1>Hello, I'm Pablo</h1>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2300&pause=1200&color=36BCF7&vCenter=true&width=480&lines=Full+stack+developer;I+take+what+AI+started;and+make+it+work+for+real+customers;then+put+it+in+front+of+people+who+pay" alt="Full stack developer. I take what AI started and make it work for real customers, then put it in front of people who pay." />
-</p>
+<p>Full stack developer. I take what AI started and make it work for real customers, then put it in front of people who pay.</p>
 
 <p>
   <a href="https://www.wib.digital/"><img src="https://img.shields.io/badge/wib.labs-0033AD?style=for-the-badge" alt="wib.labs" /></a>
@@ -37,7 +35,7 @@ Real results:
 
 - An online school: 289 new students from 478 form leads.
 - A laser cutting workshop: +127 quote requests in 2 months.
-- 130+ projects since 2022, with clients in 15+ countries.
+- <a href="https://www.fiverr.com/pablonietop">140+ projects</a> since 2022, with clients in 15+ countries.
 
 ---
 
