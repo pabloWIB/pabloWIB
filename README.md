@@ -1,6 +1,6 @@
 <h1>Hello, I'm Pablo</h1>
 
-<p>Full stack developer. I take what AI started and make it work for real customers, then put it in front of people who pay.</p>
+<p>Full stack developer. I build software products and take them to market.</p>
 
 <p>
   <a href="https://www.wib.digital/"><img src="https://img.shields.io/badge/wib.labs-0033AD?style=for-the-badge" alt="wib.labs" /></a>
