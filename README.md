@@ -11,7 +11,7 @@
 
 <p>
   <a href="https://www.fiverr.com/pablonietop/build-a-custom-internal-app-for-your-business">
-    <img src="portada-apps-2026-10-25.gif" alt="Hear about a stuck job before the client calls: a custom internal app with every job on one board" />
+    <img src="portada-apps-2026-11-04.gif" alt="Payroll, hours and staff in one app" />
   </a>
 </p>
 
@@ -76,12 +76,6 @@ Also working with C/AL & Microsoft Business Central, ERP systems, and Report Bui
     <td>
       <a href="https://www.fiverr.com/pablonietop/set-up-google-and-meta-ads-with-tracking-that-sees-every-lead-and-sale"><img src="servicio-anuncios.jpg" width="100%" alt="Set up Google and Meta ads with tracking that sees every lead and sale" /></a><br />
       <a href="https://www.fiverr.com/pablonietop/set-up-google-and-meta-ads-with-tracking-that-sees-every-lead-and-sale"><b>Set up Google and Meta ads with tracking that sees every lead and sale</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://www.fiverr.com/pablonietop/build-a-custom-internal-app-for-your-business"><img src="servicio-apps.jpg" width="100%" alt="Custom internal app for small teams" /></a><br />
-      <a href="https://www.fiverr.com/pablonietop/build-a-custom-internal-app-for-your-business"><b>Custom internal app for small teams</b></a>
     </td>
   </tr>
 </table>
