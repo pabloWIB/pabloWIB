@@ -3,10 +3,9 @@
 <p>Full stack developer. I build software products and take them to market.</p>
 
 <p>
-  <a href="https://wiblabs.com.co/"><img src="https://img.shields.io/badge/wib.labs-0033AD?style=for-the-badge" alt="wib.labs" /></a>
+  <a href="https://wiblabs.com.co/"><img src="https://img.shields.io/badge/WIB-0033AD?style=for-the-badge" alt="WIB" /></a>
   <a href="https://www.fiverr.com/pablonietop"><img src="https://img.shields.io/badge/Hire%20me%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire me on Fiverr" /></a>
   <a href="https://www.linkedin.com/company/wiblabs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/wib.labs/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p>
@@ -21,7 +20,7 @@
 
 Anyone can build with AI now. The hard part is making it work for real customers and getting it to market.
 
-I'm a full stack developer with 4+ years of experience and I run **[wib.labs](https://wiblabs.com.co/)**, a small software and marketing studio. Client repositories are private.
+I'm a full stack developer with 4+ years of experience and I run **[WIB](https://wiblabs.com.co/)**, a small software and marketing studio. Client repositories are private.
 
 ---
 
@@ -84,4 +83,4 @@ Also working with C/AL & Microsoft Business Central, ERP systems, and Report Bui
 
 ---
 
-**Pablo Nieto Pérez** · [wib.labs](https://wiblabs.com.co/) · [pablonietop on Fiverr](https://www.fiverr.com/pablonietop)
+**Pablo Nieto Pérez** · [WIB](https://wiblabs.com.co/) · [pablonietop on Fiverr](https://www.fiverr.com/pablonietop)
