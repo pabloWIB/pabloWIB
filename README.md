@@ -3,7 +3,7 @@
 <p>Full stack developer. I build software products and take them to market.</p>
 
 <p>
-  <a href="https://www.wib.digital/"><img src="https://img.shields.io/badge/wib.labs-0033AD?style=for-the-badge" alt="wib.labs" /></a>
+  <a href="https://wiblabs.com.co/"><img src="https://img.shields.io/badge/wib.labs-0033AD?style=for-the-badge" alt="wib.labs" /></a>
   <a href="https://www.fiverr.com/pablonietop"><img src="https://img.shields.io/badge/Hire%20me%20on%20Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Hire me on Fiverr" /></a>
   <a href="https://www.linkedin.com/company/wiblabs"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/wib.labs/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -21,7 +21,7 @@
 
 Anyone can build with AI now. The hard part is making it work for real customers and getting it to market.
 
-I'm a full stack developer with 4+ years of experience and I run **[wib.labs](https://www.wib.digital/)**, a small software and marketing studio. Client repositories are private.
+I'm a full stack developer with 4+ years of experience and I run **[wib.labs](https://wiblabs.com.co/)**, a small software and marketing studio. Client repositories are private.
 
 ---
 
@@ -35,7 +35,7 @@ Real results:
 
 - An online school: 289 new students from 478 form leads.
 - A laser cutting workshop: +127 quote requests in 2 months.
-- <a href="https://www.fiverr.com/pablonietop">140+ projects</a> since 2022, with clients in 15+ countries.
+- <a href="https://www.fiverr.com/pablonietop">140+ projects and 91 reviews (5.0 ★)</a> since 2022, with clients in 15+ countries.
 
 ---
 
@@ -84,4 +84,4 @@ Also working with C/AL & Microsoft Business Central, ERP systems, and Report Bui
 
 ---
 
-**Pablo Nieto Pérez** · [wib.labs](https://www.wib.digital/) · [pablonietop on Fiverr](https://www.fiverr.com/pablonietop)
+**Pablo Nieto Pérez** · [wib.labs](https://wiblabs.com.co/) · [pablonietop on Fiverr](https://www.fiverr.com/pablonietop)
